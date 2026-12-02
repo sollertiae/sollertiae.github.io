@@ -1,8 +1,13 @@
 ---
-# the default layout is 'page'
+title: About
 icon: fas fa-info-circle
 order: 4
 ---
 
-> Add Markdown syntax content to file `_tabs/about.md`{: .filepath } and it will show up on this page.
-{: .prompt-tip }
+Documenting work in systems programming and security research: building
+low-level tools, reverse engineering binaries, and working through
+offensive security labs.
+
+## Interests
+
+Systems programming · Security research

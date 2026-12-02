@@ -1,0 +1,61 @@
+---
+---
+
+@use 'main';
+
+:root[data-bs-theme="dark"] {
+  --link-color: #00d9ff;
+  --card-border-color: #3b4261;
+  --accent-secondary: #bb9af7;
+  --sidebar-active-color: #00d9ff;
+  --sidebar-hover-bg: rgba(0, 217, 255, 0.1);
+  --avatar-border-color: #bb9af7;
+  --sidebar-bg: #16161e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-bs-theme]) {
+    --link-color: #00d9ff;
+    --card-border-color: #3b4261;
+    --accent-secondary: #bb9af7;
+    --sidebar-bg: #16161e;
+  }
+}
+
+:root[data-bs-theme="light"] {
+  --link-color: #0086a3;
+  --card-border-color: #c9d6e8;
+  --accent-secondary: #6d28d9;
+  --sidebar-active-color: #0086a3;
+  --sidebar-hover-bg: rgba(0, 134, 163, 0.08);
+  --avatar-border-color: #6d28d9;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-bs-theme]) {
+    --link-color: #0086a3;
+    --card-border-color: #c9d6e8;
+    --accent-secondary: #6d28d9;
+    --sidebar-active-color: #0086a3;
+    --sidebar-hover-bg: rgba(0, 134, 163, 0.08);
+    --avatar-border-color: #6d28d9;
+  }
+}
+
+h1, h2, h3, .site-title, .post-title {
+  font-family: "JetBrains Mono", monospace;
+}
+
+#page-category a:hover,
+#page-tag a:hover,
+#access-lastmod a:hover,
+.post-tail-wrapper .license-wrapper > a:hover,
+.post-edit > a:hover,
+#search-results a:hover,
+footer a:hover,
+#topbar #breadcrumb a:hover,
+.post-meta a:not([class]):hover,
+.content a:not(.img-link):hover {
+  color: var(--accent-secondary) !important;
+  border-bottom: 1px solid var(--accent-secondary);
+}
