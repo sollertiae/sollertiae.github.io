@@ -1,6 +1,15 @@
 ---
 ---
-@import 'main';
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
 
 :root[data-bs-theme="dark"] {
   --link-color: #00d9ff;
