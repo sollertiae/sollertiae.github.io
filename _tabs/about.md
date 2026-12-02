@@ -10,4 +10,4 @@ offensive security labs.
 
 ## Interests
 
-Systems programming · Security research
+Systems programming - Security research
